@@ -9,21 +9,21 @@
   <a href="mailto:kimmedrano25@gmail.com">
     <img src="https://img.shields.io/badge/Email-kimmedrano25%40gmail.com-C84B31?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-16A34A?style=flat-square" alt="Open to Opportunities" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-16A34A?style=flat-square" alt="Open to Work" />
 </p>
 
 ---
 
 ### Featured Projects
 
-| Project | Role / Type | Stack | Live / Status |
-| :--- | :--- | :--- | :--- |
-| **NAS Student-Athlete Information System (SAIS)** | Lead Full-Stack & Mobile Dev · Client | Laravel 13, Livewire 3, Tailwind, Capacitor 8 | [sais.nas.edu.ph](https://sais.nas.edu.ph) |
-| **NAS Intranet Portal & Operations Hub** | Full-Stack & PWA Architect · Client | Custom PHP MVC, MySQL, PWA, Google SSO | [intranet.nas.edu.ph](https://intranet.nas.edu.ph) |
-| **TrackNAS — Monitoring & Evaluation** | Full-Stack Laravel Dev · Client | Laravel 12, Livewire 4, Bootstrap 5, REST API | [monitoringandevaluation.nas.edu.ph](https://monitoringandevaluation.nas.edu.ph) |
-| **NAS Materials Ticketing & Inventory** | Full-Stack Co-Dev · Client (Collaboration) | Laravel 13, Livewire 4, Tailwind v4, Chart.js, RBAC | Pre-Deploy |
-| **[PilaFree](https://github.com/kimmyyyy1/pilafree)** — RHU Virtual Queue System | Full-Stack Dev · Civic-Tech | Laravel 12, Blade, Tailwind v4, Web Speech API, Docker | [pilafree.onrender.com](https://pilafree.onrender.com) |
-| **MindMaster** — Multi-Grid Sudoku | Capstone Co-Dev · Tarlac State University | Unity 2D, C# (.NET), Android APK | Android Build |
+| Project | Stack | Status |
+| :--- | :--- | :--- |
+| **NAS SAIS** — Student-Athlete Info System<br><sub>Lead Full-Stack & Mobile Dev · Client</sub> | Laravel 13, Livewire 3, Tailwind, Capacitor 8 | [Live Site ↗](https://sais.nas.edu.ph) |
+| **NAS Intranet** — Campus Operations Hub<br><sub>Full-Stack & PWA Architect · Client</sub> | PHP MVC, MySQL, PWA, Google SSO | [Live Site ↗](https://intranet.nas.edu.ph) |
+| **TrackNAS** — Monitoring & Evaluation<br><sub>Full-Stack Laravel Dev · Client</sub> | Laravel 12, Livewire 4, Bootstrap 5, REST API | [Live Site ↗](https://monitoringandevaluation.nas.edu.ph) |
+| **NAS Materials Ticketing & Inventory**<br><sub>Full-Stack Co-Dev · Client (Collaboration)</sub> | Laravel 13, Livewire 4, Tailwind v4, Chart.js, RBAC | Pre-Deploy |
+| **[PilaFree](https://github.com/kimmyyyy1/pilafree)** — RHU Virtual Queue System<br><sub>Full-Stack Dev · Civic-Tech</sub> | Laravel 12, Blade, Tailwind v4, Web Speech API, Docker | [Live Demo ↗](https://pilafree.onrender.com) |
+| **MindMaster** — Multi-Grid Sudoku<br><sub>Capstone Co-Dev · Tarlac State University</sub> | Unity 2D, C# (.NET), Android APK | Android Build |
 
 ---
 
