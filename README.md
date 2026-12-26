@@ -6,6 +6,9 @@
   <a href="https://kimmedrano.is-a.dev">
     <img src="https://img.shields.io/badge/Portfolio-kimmedrano.is--a.dev-0D0D0D?style=flat-square&logo=googlechrome&logoColor=F7F5F0" alt="Portfolio" />
   </a>
+  <a href="https://www.linkedin.com/in/kim-medrano/">
+    <img src="https://img.shields.io/badge/LinkedIn-kim--medrano-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:kimmedrano25@gmail.com">
     <img src="https://img.shields.io/badge/Email-kimmedrano25%40gmail.com-C84B31?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -59,5 +62,6 @@
 ### Connect
 
 - **Portfolio:** [https://kimmedrano.is-a.dev](https://kimmedrano.is-a.dev)
+- **LinkedIn:** [linkedin.com/in/kim-medrano](https://www.linkedin.com/in/kim-medrano/)
 - **Email:** [kimmedrano25@gmail.com](mailto:kimmedrano25@gmail.com)
 - **Education:** Tarlac State University
