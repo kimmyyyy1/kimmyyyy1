@@ -3,8 +3,8 @@
 **Full-Stack Web & Mobile Developer** based in the **Philippines** — building production institutional platforms, civic-tech systems, PWAs, and mobile apps.
 
 <p>
-  <a href="https://kimmedrano.pages.dev">
-    <img src="https://img.shields.io/badge/Portfolio-kimmedrano.pages.dev-0D0D0D?style=flat-square&logo=googlechrome&logoColor=F7F5F0" alt="Portfolio" />
+  <a href="https://kimmedrano.is-a.dev">
+    <img src="https://img.shields.io/badge/Portfolio-kimmedrano.is--a.dev-0D0D0D?style=flat-square&logo=googlechrome&logoColor=F7F5F0" alt="Portfolio" />
   </a>
   <a href="mailto:kimmedrano25@gmail.com">
     <img src="https://img.shields.io/badge/Email-kimmedrano25%40gmail.com-C84B31?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -58,6 +58,6 @@
 
 ### Connect
 
-- **Portfolio:** [https://kimmedrano.pages.dev](https://kimmedrano.pages.dev)
+- **Portfolio:** [https://kimmedrano.is-a.dev](https://kimmedrano.is-a.dev)
 - **Email:** [kimmedrano25@gmail.com](mailto:kimmedrano25@gmail.com)
 - **Education:** Tarlac State University
